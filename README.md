@@ -6,6 +6,19 @@ It provides **tamper-proof evidence storage, role-based collaboration, and compl
 
 ---
 
+## 🌐 Live Deployment
+
+🚀 **Frontend (Production UI)**  
+🔗 https://haxchain.vercel.app
+
+🛠️ **Backend API (Render)**  
+🔗 https://haxchain-backend.onrender.com  
+
+> ⚠️ Note: Backend URL is an API service and may return 404 on browser access.  
+> Use via frontend or API clients only.
+
+ ---
+
 ## 🚀 Why HAXCHAIN?
 
 Traditional file storage systems fail to ensure:
