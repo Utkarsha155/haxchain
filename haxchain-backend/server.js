@@ -14,9 +14,13 @@ import profileRoutes from "./routes/profile.routes.js"
 const app = express()
 
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: [
+    "http://localhost:5173",
+    "https://haxchain.vercel.app"
+  ],
   credentials: true
 }))
+
 
 app.use(express.json())
 
@@ -28,7 +32,13 @@ app.use("/api/report", reportRoutes)
 app.use("/api/collaborator", collaboratorRoutes)
 app.use("/api/profile", profileRoutes)
 
-const PORT = 5000
+app.get("/health", (req, res) => {
+  res.json({ status: "HAXCHAIN backend running" })
+})
+
+
+const PORT = process.env.PORT || 5000
+
 app.listen(PORT, () => {
-  console.log(`HAXCHAIN running on port ${PORT}`)
+  console.log(`Server running on port ${PORT}`)
 })
